@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-0.1.1-376E95?style=flat-square" alt="version">
-  <img src="https://img.shields.io/badge/status-complete-376E95?style=flat-square" alt="status">
+  <img src="https://img.shields.io/badge/status-complete-1A7F37?style=flat-square" alt="status">
   <img src="https://img.shields.io/badge/Google%20Web%20Designer-16.3-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Web Designer">
   <img src="https://img.shields.io/badge/HTML5-browser-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/content-warning-376E95?style=flat-square" alt="content warning">
