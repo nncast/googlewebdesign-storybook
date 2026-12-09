@@ -2,7 +2,7 @@
 <p align="center"><i>An interactive animated storybook, adapted from "Rabbit Stew"</i></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.1-376E95?style=flat-square" alt="version">
+  <img src="https://img.shields.io/badge/version-0.1.2-376E95?style=flat-square" alt="version">
   <img src="https://img.shields.io/badge/status-complete-1A7F37?style=flat-square" alt="status">
   <img src="https://img.shields.io/badge/Google%20Web%20Designer-16.3-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Web Designer">
   <img src="https://img.shields.io/badge/HTML5-browser-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
@@ -20,7 +20,7 @@
 **Dinner With Grandpa** is an interactive, animated picture-book adaptation of the short story ["Rabbit Stew"](https://www.scaryforkids.com/rabbit-stew/), designed and built in **Google Web Designer**.
 It started as a UI/UX exercise in interactive design and grew into a 70-page illustrated story. With the title, settings, credits and ending screens, the full page deck has 150 pages, each with its own animation, music and sound.
 
-> **Current version: v0.1.1**, a documentation update to v0.1.0, the first release (June 2024). See the [Release Notes](https://github.com/nncast/GoogleWebDesign-Storybook/releases) for details.
+> **Current version: v0.1.2**: the background music (Träumerei) plays again. v0.1.0 was the first release (June 2024). See the [Release Notes](https://github.com/nncast/GoogleWebDesign-Storybook/releases) for details.
 
 > **Content warning:** this storybook contains death, graphic violence, a suggestive reference to cannibalism, and **flashing lights**. The same warning is shown before the story begins.
 
