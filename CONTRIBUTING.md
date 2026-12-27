@@ -26,6 +26,8 @@ Install [Google Web Designer](https://webdesigner.withgoogle.com/) (the project 
 ## Guidelines
 
 - Edit the story in Google Web Designer, not by hand in the HTML, so `Storybook_Demo.html` still opens there.
+- There is one Settings page for the whole story. Point every settings button at it, and never duplicate it.
+- To change the settings window, edit `component/storybook-settings/`, raise `version` in its `manifest.json`, then run `node component/build.mjs` (Node.js 22.2 or newer).
 - Put new illustrations, music and sound effects in `assets/`, and keep them small: the whole story loads in the browser.
 - Use only art and audio you are allowed to share, and credit it in the README.
 - If a change adds violence, flashing lights or other upsetting content, update the content warning in the story and in the README.
