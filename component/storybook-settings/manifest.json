@@ -1,0 +1,344 @@
+{
+  "name": "Storybook Settings",
+  "type": "storybook-settings",
+  "tagName": "storybook-settings",
+  "version": 1,
+  "customElementsVersion": 1,
+  "description": "One settings window for a whole storybook: volume for music, sound effects and ambient sounds, story text speed, and flashing lights. It also fits the story to any screen. Put it on one page. It runs the Next, Previous, Home and Settings buttons, so copied pages work right away.",
+  "defaultWidth": 568,
+  "defaultHeight": 446,
+  "nestable": false,
+  "files": {
+    "js": [
+      "storybook-settings.js"
+    ]
+  },
+  "attributes": [
+    {
+      "name": "title-text",
+      "label": "Title",
+      "type": "string",
+      "description": "The heading of the window.",
+      "required": false,
+      "defaultValue": "Settings"
+    },
+    {
+      "name": "done-text",
+      "label": "Close button",
+      "type": "string",
+      "description": "The button that closes the window.",
+      "required": false,
+      "defaultValue": "Back to the story"
+    },
+    {
+      "name": "reset-text",
+      "label": "Reset button",
+      "type": "string",
+      "description": "The button that puts everything back.",
+      "required": false,
+      "defaultValue": "Reset"
+    },
+    {
+      "name": "panel-color",
+      "label": "Panel color",
+      "type": "color",
+      "description": "Background of the window.",
+      "required": false,
+      "defaultValue": "#2B3A52"
+    },
+    {
+      "name": "text-color",
+      "label": "Text color",
+      "type": "color",
+      "description": "Labels and icons.",
+      "required": false,
+      "defaultValue": "#E7DFFF"
+    },
+    {
+      "name": "title-color",
+      "label": "Title color",
+      "type": "color",
+      "description": "The heading.",
+      "required": false,
+      "defaultValue": "#E7DFFF"
+    },
+    {
+      "name": "frame-color",
+      "label": "Frame color",
+      "type": "color",
+      "description": "Frame, small headings and the chosen option.",
+      "required": false,
+      "defaultValue": "#E8C6A5"
+    },
+    {
+      "name": "accent-color",
+      "label": "Accent color",
+      "type": "color",
+      "description": "Sliders and the close button.",
+      "required": false,
+      "defaultValue": "#E8C6A5"
+    },
+    {
+      "name": "title-font",
+      "label": "Title font",
+      "type": "string",
+      "description": "A font used in your document.",
+      "required": false,
+      "defaultValue": "Silkscreen, sans-serif"
+    },
+    {
+      "name": "body-font",
+      "label": "Text font",
+      "type": "string",
+      "description": "A font used in your document.",
+      "required": false,
+      "defaultValue": "\"Open Sans\", \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "click-sound",
+      "label": "Click sound",
+      "type": "string",
+      "description": "ID of the audio to play when a control is used. Leave empty for none.",
+      "required": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "flash-elements",
+      "label": "Flashing IDs",
+      "type": "string",
+      "description": "IDs of elements that flash, separated by commas. Readers can turn these off.",
+      "required": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "next-buttons",
+      "label": "Next buttons",
+      "type": "string",
+      "description": "Tap areas whose ID starts with this open the next page.",
+      "required": false,
+      "defaultValue": "TapArea_Next"
+    },
+    {
+      "name": "previous-buttons",
+      "label": "Back buttons",
+      "type": "string",
+      "description": "Tap areas whose ID starts with this open the page before.",
+      "required": false,
+      "defaultValue": "TapArea_Prev"
+    },
+    {
+      "name": "home-buttons",
+      "label": "Home buttons",
+      "type": "string",
+      "description": "Tap areas whose ID starts with this open the home page.",
+      "required": false,
+      "defaultValue": "TapArea_Home"
+    },
+    {
+      "name": "settings-buttons",
+      "label": "Gear buttons",
+      "type": "string",
+      "description": "Tap areas whose ID starts with this open the settings.",
+      "required": false,
+      "defaultValue": "TapArea_Set"
+    },
+    {
+      "name": "home-page",
+      "label": "Home page",
+      "type": "string",
+      "description": "Name of the page that home buttons open.",
+      "required": false,
+      "defaultValue": "Title"
+    },
+    {
+      "name": "label-music",
+      "label": "Music label",
+      "type": "string",
+      "description": "",
+      "required": false,
+      "defaultValue": "Music",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "label-effects",
+      "label": "Effects label",
+      "type": "string",
+      "description": "",
+      "required": false,
+      "defaultValue": "Sound effects",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "label-ambient",
+      "label": "Ambient label",
+      "type": "string",
+      "description": "",
+      "required": false,
+      "defaultValue": "Ambient sounds",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "label-typing",
+      "label": "Typing label",
+      "type": "string",
+      "description": "",
+      "required": false,
+      "defaultValue": "Story text",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "label-flashing",
+      "label": "Flashing label",
+      "type": "string",
+      "description": "",
+      "required": false,
+      "defaultValue": "Flashing lights",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "section-texts",
+      "label": "Headings",
+      "type": "string",
+      "description": "Two headings, separated by a comma.",
+      "required": false,
+      "defaultValue": "Sound, Reading",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "option-texts",
+      "label": "Option words",
+      "type": "string",
+      "description": "Four words, separated by commas.",
+      "required": false,
+      "defaultValue": "Typed, All at once, On, Off",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "music-prefix",
+      "label": "Music prefix",
+      "type": "string",
+      "description": "Audio whose ID starts with this is music.",
+      "required": false,
+      "defaultValue": "Music_",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "effects-prefix",
+      "label": "Effects prefix",
+      "type": "string",
+      "description": "Audio whose ID starts with this is a sound effect.",
+      "required": false,
+      "defaultValue": "SFX_",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "ambient-prefix",
+      "label": "Ambient prefix",
+      "type": "string",
+      "description": "Audio whose ID starts with this is an ambient sound.",
+      "required": false,
+      "defaultValue": "Ambient_",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "storage-key",
+      "label": "Save name",
+      "type": "string",
+      "description": "Set a name to keep choices when the file moves.",
+      "required": false,
+      "defaultValue": "",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    },
+    {
+      "name": "fit-screen",
+      "label": "Fit any screen",
+      "type": "string",
+      "description": "on: the story fills any screen, phones too. off: it keeps its own size.",
+      "required": false,
+      "defaultValue": "on"
+    },
+    {
+      "name": "page-color",
+      "label": "Around the story",
+      "type": "color",
+      "description": "The color around the story when the screen has another shape.",
+      "required": false,
+      "defaultValue": "#161D29"
+    },
+    {
+      "name": "rotate-text",
+      "label": "Turn phone text",
+      "type": "string",
+      "description": "Shown under the story on a phone held upright.",
+      "required": false,
+      "defaultValue": "Turn your phone sideways to read."
+    },
+    {
+      "name": "touch-elements",
+      "label": "Show on touch",
+      "type": "string",
+      "description": "IDs of elements that only show on hover, separated by commas. Touch screens always show them.",
+      "required": false,
+      "defaultValue": "",
+      "gwdSpecific": {
+        "advanced": true
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "settingsopen",
+      "label": "Settings opened",
+      "description": "Sent when the window opens."
+    },
+    {
+      "name": "settingsclose",
+      "label": "Settings closed",
+      "description": "Sent when the window closes."
+    },
+    {
+      "name": "settingschange",
+      "label": "Settings changed",
+      "description": "Sent when the reader changes a setting."
+    }
+  ],
+  "methods": [
+    {
+      "name": "open",
+      "label": "Open settings",
+      "description": "Opens the settings window."
+    },
+    {
+      "name": "close",
+      "label": "Close settings",
+      "description": "Closes the settings window."
+    },
+    {
+      "name": "reset",
+      "label": "Reset settings",
+      "description": "Puts every setting back to its default."
+    }
+  ]
+}
